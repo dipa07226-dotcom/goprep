@@ -2,7 +2,6 @@ import React from "react";
 import {Button} from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
-import {dummyInterviews} from "@/constants";
 import InterviewCard from "@/components/InterviewCard";
 
 const Page =() => {
@@ -25,9 +24,9 @@ const Page =() => {
           <h2>Your Interview</h2>
 
           <div className="interviews-section">
-            {dummyInterviews.map((interview) => (
-                <InterviewCard { ...interview} />
-            ))}
+            {/*{dummyInterviews.map((interview) => (*/}
+            {/*    <InterviewCard { ...interview}/>*/}
+            {/*))}*/}
             {/*<p>You haven&apos;t taken any interviews yet</p>*/}
           </div>
         </section>
@@ -36,9 +35,9 @@ const Page =() => {
           <h2>Take an Interview</h2>
 
           <div className="interviews-section">
-            {dummyInterviews.map((interview) => (
-                <InterviewCard { ...interview} />
-            ))}
+            {/*{dummyInterviews.map((interview) => (*/}
+            {/*    <InterviewCard { ...interview} />*/}
+            {/*))}*/}
           </div>
         </section>
       </>

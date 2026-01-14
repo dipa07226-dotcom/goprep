@@ -153,7 +153,7 @@ const Agent = ({
                     <div className="avatar">
                         <Image
                             src="/ai-avatar.png"
-                            alt="profile-image"
+                            alt="vapi"
                             width={65}
                             height={54}
                             className="object-cover"
@@ -168,7 +168,7 @@ const Agent = ({
                     <div className="card-content">
                         <Image
                             src="/user-avatar.png"
-                            alt="profile-image"
+                            alt="user avatar"
                             width={539}
                             height={539}
                             className="rounded-full object-cover size-[120px]"
@@ -197,18 +197,17 @@ const Agent = ({
             <div className="w-full flex justify-center">
                 {callStatus !== "ACTIVE" ? (
                     <button className="relative btn-call" onClick={() => handleCall()}>
-            <span
-                className={cn(
-                    "absolute animate-ping rounded-full opacity-75",
-                    callStatus !== "CONNECTING" && "hidden"
-                )}
-            />
+                        <span
+                            className={cn("absolute animate-ping rounded-full opacity-75",
+                                    callStatus !== "CONNECTING" && "hidden"
+                                )}
+                            />
 
                         <span className="relative">
-              {callStatus === "INACTIVE" || callStatus === "FINISHED"
-                  ? "Call"
-                  : ". . ."}
-            </span>
+                          {callStatus === "INACTIVE" || callStatus === "FINISHED"
+                              ? "Call"
+                              : ". . ."}
+                        </span>
                     </button>
                 ) : (
                     <button className="btn-disconnect" onClick={() => handleDisconnect()}>
