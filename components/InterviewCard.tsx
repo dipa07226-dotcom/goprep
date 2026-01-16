@@ -60,10 +60,10 @@ const InterviewCard = async ({
                         className="rounded-full object-fit size-[90px]"
                     />
 
-                    {/* Interview Role */}
+                     Interview Role
                     <h3 className="mt-5 capitalize">{role} Interview</h3>
 
-                    {/* Date & Score */}
+                     Date & Score
                     <div className="flex flex-row gap-5 mt-3">
                         <div className="flex flex-row gap-2">
                             <Image
